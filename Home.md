@@ -12,7 +12,7 @@ Before submitting a pull request to the main project, we need to test our change
 
    Linux users will use their system package manager (apt, pacman, yum...) to install the package called `npm`.
 
-   Windows users will go on the [node.js web page](https://nodejs.org/en/) and install node with npm.
+   Windows users will go on the [node.js web page](https://nodejs.org/en/) and install npm bundled with node.js.
 
    Congratulation, you are now a web "developer"! Now go to the next step.
 
