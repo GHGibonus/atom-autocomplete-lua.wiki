@@ -9,7 +9,9 @@ Before submitting a pull request to the main project, we need to test our change
  - Acquire git. If you are on Linux, you are in luck, because you already have it! On Windows, you'll need to install it, the binaries are [available here](https://git-scm.com/downloads).
 
  - Acquire the node.js Package manager (npm). You'll bloat your system to no end with that! But if you have Atom already installed, you already have node.js installed, so you might as well...
+
    Linux users will use their system package manager (apt, pacman, yum...) to install the package called `npm`.
+
    Windows users will <insert Windows npm install instructions here>
    Congratulation, you are now a web "developer"! Now go to the next step
 
