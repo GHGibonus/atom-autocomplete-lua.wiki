@@ -12,15 +12,16 @@ Before submitting a pull request to the main project, we need to test our change
 
    Linux users will use their system package manager (apt, pacman, yum...) to install the package called `npm`.
 
-   Windows users will <insert Windows npm install instructions here>
-   Congratulation, you are now a web "developer"! Now go to the next step
+   Windows users will go on the [node.js web page](https://nodejs.org/en/) and install node with npm.
+
+   Congratulation, you are now a web "developer"! Now go to the next step.
 
  - Clone the repository with git in your atom package directory.
-   - Go in your Atom package directory using the git cmd (Windows) or your terminal (Linoox) with something like `cd ~/.atom/packages`.
+   - Go in your Atom package directory using the git cmd (Windows) or your terminal (Linoox) with `cd ~/.atom/packages`.
    - Type `git clone https://github.com/GHGibonus/atom-autocomplete-lua.git --branch 
 type-deduction --single-branch autocomplete-lua`. This will clone my branch into a folder called "autocomplete-lua".
  
- - Your last task is to install the required dependencies of autocomplete-lua. To do so, go in the autocomplete-lua folder (`cd autocomplete-lua`) and type `npm install`.
+ - Your last task is to install the required dependencies of autocomplete-lua. To do so, go in the autocomplete-lua folder (`cd autocomplete-lua`) and type `npm install`. The installation process will take a while because node is *so efficient!*.
 
  - Once the installation process is done, you can close your terminal and open Atom. Go in the packages tab and look for autocomplete-lua. Look at its setting, if you find a drop down multiple choice option, select `infers from already defined types`.
 
